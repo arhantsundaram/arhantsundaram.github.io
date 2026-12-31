@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEA Paper Solutions</title>
+  <style>
+    :root {
+      --paper: #f4f1e8;
+      --card: #fffdf6;
+      --ink: #1a1a1a;
+      --link: #0000cc;
+      --visited: #660099;
+      --border: #1a1a1a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 2px solid var(--border);
+      box-shadow: 6px 6px 0 var(--border);
+      padding: 24px;
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 4px;
+      letter-spacing: 1px;
+    }
+
+    .tagline {
+      margin: 0 0 12px;
+      font-style: italic;
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    nav {
+      font-family: "Courier New", monospace;
+      font-size: 0.95rem;
+    }
+
+    nav span { color: #999; margin: 0 6px; }
+
+    h2 {
+      font-size: 1.3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-top: 32px;
+    }
+
+    a { color: var(--link); }
+    a:visited { color: var(--visited); }
+
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+
+    .box {
+      border: 1px solid var(--border);
+      background: #fff;
+      padding: 12px 16px;
+      margin: 16px 0;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 12px;
+      border-top: 2px solid var(--border);
+      text-align: center;
+      font-family: "Courier New", monospace;
+      font-size: 0.8rem;
+      color: #555;
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 12px 8px; }
+      .page { padding: 16px; box-shadow: 4px 4px 0 var(--border); }
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>AEA Paper Solutions</h1>
+      <p class="tagline">The Advanced Extension Award (AEA) is an optional, extra Mathematics exam for top A-level students</p>
+      <!--<nav>
+        <a href="#about">About</a><span>|</span>
+        <a href="#links">Links</a><span>|</span>
+        <a href="#contact">Contact</a>
+      </nav> !-->
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>Hello and welcome. Here you will find a collection of worked solutions to past AEA papers, which you may find useful if you are preparing for the AEA.</p>
+      </section>
+
+      <section id="links">
+        <h2>Links</h2>
+        <div class="box">
+          <ul>
+            <li><a href="assets/pdf/AEA_2025_solutions.pdf">2025 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2024_solutions.pdf">2024 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2023_solutions.pdf">2023 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2022_solutions.pdf">2022 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2020_solutions.pdf">2020 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2019_solutions.pdf">2019 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2017_solutions.pdf">2017 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2016_solutions.pdf">2016 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2015_solutions.pdf">2015 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2014_solutions.pdf">2014 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2013_solutions.pdf">2013 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2012_solutions.pdf">2012 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2011_solutions.pdf">2011 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2010_solutions.pdf">2010 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2009_solutions.pdf">2009 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2008_solutions.pdf">2008 paper (PDF)</a></li>
+            <li><a href="assets/pdf/AEA_2006_solutions.pdf">2006 paper (PDF)</a></li>
+            
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>If you have access to the missing papers, or just want to get in touch, write to <a href="mailto:arhantsundaram@gmail.com">arhantsundaram@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2025 My Website &middot; Best viewed in any browser
+    </footer>
+  </div>
+</body>
+</html>
